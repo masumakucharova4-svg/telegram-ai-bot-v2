@@ -1,0 +1,11 @@
+pyTelegramBotAPI
+google-genai
+python-docx
+<<<<<<< HEAD
+openpyxl
+python-pptx
+Pillow
+matplotlib
+=======
+python-pptx
+>>>>>>> f2fff529643f332f95b31c6a8d8c7110a3af13e7
